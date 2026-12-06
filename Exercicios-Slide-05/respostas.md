@@ -35,7 +35,7 @@ int main(void){
 #include<stdio.h>
 
 void compra(int* conta, int valor){
-    *conta -= 500;
+    *conta -= valor;
 }
 
 int main(void){
